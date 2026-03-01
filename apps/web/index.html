@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Outreach</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </div>
+          <span class="brand-word">Outreach</span>
+        </div>
+        <nav class="topnav">
+          <button class="topnav-link is-active" data-section="dashboard">Dashboard</button>
+          <button class="topnav-link" data-section="feed">Today Feed</button>
+          <button class="topnav-link" data-section="pipeline">Pipeline</button>
+          <button class="topnav-link" data-section="contacts">Contacts</button>
+          <button class="topnav-link" data-section="assistant">AI Coach</button>
+        </nav>
+        <div class="topbar-actions">
+          <button id="open-add-contact" class="topbar-button topbar-button--ghost">Add contact</button>
+          <button class="topbar-avatar">ON</button>
+        </div>
+      </header>
+
+      <main class="dashboard">
+        <section class="hero-banner" id="dashboard">
+          <div class="hero-copy">
+            <p class="eyebrow">Student CRM + Next-Step Coach</p>
+            <h1>Here are the actions that will get you more replies, chats, and referrals.</h1>
+            <p class="hero-text">
+              Outreach turns LinkedIn DMs, emails, notes, and follow-ups into one recruiting-native system of action.
+            </p>
+            <div class="hero-cta-row">
+              <button class="cta-button">Open Today feed</button>
+              <button class="secondary-button">Import extension captures</button>
+            </div>
+          </div>
+          <div class="hero-panel">
+            <div class="hero-panel__header">
+              <strong>Week 1 onboarding</strong>
+              <span id="completion-label">0/5 complete</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-bar__fill" id="hero-progress-fill"></div>
+            </div>
+            <div class="checklist-grid" id="checklist-grid"></div>
+          </div>
+        </section>
+
+        <section class="surface-card section-block">
+          <div class="section-heading">
+            <div>
+              <h2>Today</h2>
+              <p>One feed that tells you exactly what to do next.</p>
+            </div>
+            <div class="section-actions">
+              <span class="pill">Reply rate tracker</span>
+              <span class="pill">Recruiting-native cadences</span>
+            </div>
+          </div>
+          <div class="stats-row" id="metrics"></div>
+          <div class="today-grid" id="feed">
+            <div class="surface-subcard">
+              <div class="subcard-header">
+                <div>
+                  <p class="eyebrow">Priority queue</p>
+                  <h3>Today feed</h3>
+                </div>
+                <button class="mini-button">All actions</button>
+              </div>
+              <div class="task-list" id="today-feed"></div>
+            </div>
+            <div class="surface-subcard">
+              <div class="subcard-header">
+                <div>
+                  <p class="eyebrow">Weekly goal</p>
+                  <h3>Action scoreboard</h3>
+                </div>
+              </div>
+              <div class="scoreboard" id="scoreboard"></div>
+              <div class="coach-card">
+                <p class="eyebrow">What matters</p>
+                <h3>Outcome promise</h3>
+                <p>Outreach should help you book more chats first, then compound into referrals and interviews.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-grid">
+          <article class="surface-card feature-card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Capture</p>
+                <h2>The Simplify moment</h2>
+              </div>
+            </div>
+            <p>Capture a LinkedIn profile, LinkedIn thread, or Gmail thread in one click, then schedule the first follow-up instantly.</p>
+            <div class="quick-actions">
+              <div class="quick-action">
+                <strong>LinkedIn profile</strong>
+                <span>Auto-fill name, company, title, URL</span>
+              </div>
+              <div class="quick-action">
+                <strong>LinkedIn DM</strong>
+                <span>Log outreach and create a cadence</span>
+              </div>
+              <div class="quick-action">
+                <strong>Gmail</strong>
+                <span>Import email outreach without manual notes</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="surface-card feature-card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">AI assistant</p>
+                <h2>Draft messages with context</h2>
+              </div>
+            </div>
+            <p>Use contact notes, recruiting track, and stage to draft thank-yous, follow-ups, and referral asks that teach while they write.</p>
+            <div class="coach-card coach-card--blue">
+              <p class="eyebrow">Sticky feature</p>
+              <h3>Why this works</h3>
+              <p>The draft generator explains the reasoning so anxious students learn the cadence while moving faster.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="surface-card section-block" id="pipeline">
+          <div class="section-heading">
+            <div>
+              <h2>Outreach pipeline</h2>
+              <p>Structured stages built around coffee chats, thank-yous, check-ins, and referral asks.</p>
+            </div>
+            <div class="section-actions">
+              <button class="mini-button">Import CSV</button>
+              <button class="mini-button">Export contacts</button>
+            </div>
+          </div>
+          <div class="pipeline-board" id="pipeline-board"></div>
+        </section>
+
+        <section class="two-column-section">
+          <div class="surface-card section-block" id="contacts">
+            <div class="section-heading">
+              <div>
+                <h2>Contact profile</h2>
+                <p>Timeline, next actions, templates, and notes in one student-native profile.</p>
+              </div>
+            </div>
+            <div class="contact-layout">
+              <div class="contact-list" id="contact-list"></div>
+              <div class="contact-detail" id="contact-detail"></div>
+            </div>
+          </div>
+
+          <div class="stack-column">
+            <section class="surface-card section-block" id="assistant">
+              <div class="section-heading">
+                <div>
+                  <h2>AI coach</h2>
+                  <p>Draft the message, explain the move, and set the next action.</p>
+                </div>
+              </div>
+              <div id="assistant-panel"></div>
+            </section>
+
+            <section class="surface-card section-block">
+              <div class="section-heading">
+                <div>
+                  <h2>Transcript coaching</h2>
+                  <p>Phase 2 feature, but visible in the product story.</p>
+                </div>
+              </div>
+              <div class="transcript-card">
+                <div>
+                  <strong>Upload transcript</strong>
+                  <p>Fastest MVP path: upload transcript text and return thank-you guidance, intro timing, and next steps.</p>
+                </div>
+                <button class="cta-button cta-button--small">Upload transcript</button>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="surface-card section-block">
+          <div class="section-heading">
+            <div>
+              <h2>Extension + imports</h2>
+              <p>User-triggered capture only. No privileged APIs required.</p>
+            </div>
+          </div>
+          <div class="imports-grid">
+            <div class="surface-subcard">
+              <p class="eyebrow">Chrome extension</p>
+              <h3>Add to Outreach Tracker</h3>
+              <p>The extension captures name, company, title, channel, and intent from LinkedIn and Gmail.</p>
+            </div>
+            <div class="surface-subcard">
+              <p class="eyebrow">JSON import</p>
+              <h3>Import captured contacts</h3>
+              <textarea id="import-text" placeholder='[{"name":"Avery Chen","company":"Google","title":"PM","channel":"linkedin","intent":"coffee_chat"}]'></textarea>
+              <button id="import-json" class="cta-button cta-button--small">Import captures</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="contact-dialog">
+      <form id="contact-form" class="dialog-form" method="dialog">
+        <div>
+          <p class="eyebrow">Manual capture</p>
+          <h3>Add a contact</h3>
+        </div>
+        <label>Name <input name="name" required /></label>
+        <label>Company <input name="company" required /></label>
+        <label>Title <input name="title" required /></label>
+        <label>Channel
+          <select name="channel">
+            <option value="linkedin">LinkedIn</option>
+            <option value="email">Email</option>
+          </select>
+        </label>
+        <label>Intent
+          <select name="intent">
+            <option value="coffee_chat">Coffee chat</option>
+            <option value="learn_role">Learn about role</option>
+            <option value="referral">Referral</option>
+            <option value="casing">Case prep</option>
+          </select>
+        </label>
+        <label>LinkedIn / email URL <input name="url" /></label>
+        <label>Notes <textarea name="notes" rows="3"></textarea></label>
+        <menu class="dialog-actions">
+          <button value="cancel" class="secondary-button">Cancel</button>
+          <button value="default" class="cta-button cta-button--small">Save contact</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

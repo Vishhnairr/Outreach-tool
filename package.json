@@ -1,0 +1,9 @@
+{
+  "name": "simplify-for-outreach-mvp",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "serve:web": "python3 -m http.server 4173 -d apps/web",
+    "check:js": "node --check apps/web/app.js && node --check extensions/chrome/content.js && node --check extensions/chrome/popup.js && node --check extensions/chrome/background.js"
+  }
+}

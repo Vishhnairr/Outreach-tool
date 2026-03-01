@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Simplify for Outreach",
+  "description": "Capture LinkedIn and Gmail outreach into a student recruiting CRM queue.",
+  "version": "0.1.0",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://www.linkedin.com/*", "https://mail.google.com/*"],
+  "action": {
+    "default_title": "Simplify for Outreach",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*", "https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
