@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simplify for Outreach</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <p class="eyebrow">Capture queue</p>
+      <h1>Simplify for Outreach</h1>
+      <p class="muted">Review captured people, then export JSON into the web app.</p>
+      <div class="actions">
+        <button id="copy-json">Copy JSON</button>
+        <button id="clear-captures" class="ghost">Clear</button>
+      </div>
+      <section id="capture-list" class="capture-list"></section>
+      <textarea id="json-output" readonly></textarea>
+    </main>
+    <script src="./popup.js"></script>
+  </body>
+</html>
